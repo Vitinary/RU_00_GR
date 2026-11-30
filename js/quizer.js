@@ -1278,7 +1278,8 @@ let ru_2000_gr = [
 	{
 		pack : RU_2000_GR_PACK_3,
 		group : 'Инфинити',
-		song : "Где ты (2008)"
+		song : "Где ты (2008)",
+		ignore : true
 	},
 	{
 		pack : RU_2000_GR_PACK_3,
@@ -2029,6 +2030,11 @@ let ru_2000_gr = [
 		pack : RU_2000_GR_PACK_8,
 		group : "63 регион",
 		song : "Рисковать (2005)"
+	},
+	{
+		pack : RU_2000_GR_PACK_3,
+		group : 'Инфинити',
+		song : "Замечталась (2009)"
 	}
 ];
 
